@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by Superintendencia Financiera de Colombia — 1 rate. Updated 2026-12-03.</summary>
+<summary>Table as text: published 2026-12-04 by Superintendencia Financiera de Colombia — 1 rate. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | COP | reference | 3468.37 |
+| USD | COP | reference | 3517.43 |
 
 </details>
 

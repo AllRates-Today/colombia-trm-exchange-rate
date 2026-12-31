@@ -32,11 +32,11 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Superintendencia Financiera de Colombia — 1 rate. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Superintendencia Financiera de Colombia — 1 rate. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | COP | reference | 3419.64 |
+| USD | COP | reference | 3466.66 |
 
 </details>
 
